@@ -1,0 +1,30 @@
+# Diretório de Módulos
+# Ignora todas as dependências do npm.
+/node_modules
+
+# Arquivos de Build/Produção
+# O diretório que o Vite gera para o build de produção.
+/dist
+
+# Logs de Erro do NPM
+# Arquivos de log gerados pelo NPM.
+npm-debug.log*
+.npm
+
+# Variáveis de Ambiente
+# Nunca suba chaves secretas ou de API.
+.env
+.env.*
+.local
+
+# IDEs e Editores
+# Configurações específicas do editor que não devem ser compartilhadas.
+
+# Visual Studio Code
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# Outros
+.DS_Store # (Arquivos gerados pelo macOS)
+Thumbs.db # (Arquivos gerados pelo Windows)
